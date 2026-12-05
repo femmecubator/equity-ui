@@ -63,7 +63,7 @@ export const typographySizeMapping: Record<
     1: 'large', // meta large
     2: 'default', // meta default
     3: 'small', // meta small
-    4: 'small-sentence-case', // meta small-sentence-case
+    4: 'xsmall', // meta xsmall
     5: null, // not available
     6: null, // not available
     7: null, // not available

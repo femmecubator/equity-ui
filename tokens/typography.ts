@@ -110,7 +110,7 @@ export const typography = {
         fontStyle: 'normal',
         fontStretch: 'normal',
         letterSpacing: 0,
-        lineHeight: 28,
+        lineHeight: 36,
         paragraphIndent: 0,
         paragraphSpacing: 0,
         textCase: 'none',
@@ -383,11 +383,11 @@ export const typography = {
         paragraphSpacing: 0,
         textCase: 'uppercase',
       },
-      'small-sentence-case': {
+      xsmall: {
         fontSize: 10,
         textDecoration: 'none',
         fontFamily: 'Inter',
-        fontWeight: 400,
+        fontWeight: 600,
         fontStyle: 'normal',
         fontStretch: 'normal',
         letterSpacing: 1.4,

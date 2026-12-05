@@ -168,7 +168,7 @@
             "fontStyle":  "normal",
             "fontStretch":  "normal",
             "letterSpacing":  0,
-            "lineHeight":  28,
+            "lineHeight":  36,
             "paragraphIndent":  0,
             "paragraphSpacing":  0,
             "textCase":  "none"
@@ -630,14 +630,14 @@
             }
           }
         },
-        "small-sentence-case":  {
+        "xsmall":  {
           "description":  "legal and fineprint text",
           "type":  "custom-fontStyle",
           "value":  {
             "fontSize":  10,
             "textDecoration":  "none",
             "fontFamily":  "Inter",
-            "fontWeight":  400,
+            "fontWeight":  600,
             "fontStyle":  "normal",
             "fontStretch":  "normal",
             "letterSpacing":  1.4,
@@ -2150,7 +2150,7 @@
           },
           "lineHeight":  {
             "type":  "dimension",
-            "value":  28
+            "value":  36
           },
           "paragraphIndent":  {
             "type":  "dimension",
@@ -3095,7 +3095,7 @@
             "value":  "uppercase"
           }
         },
-        "small-sentence-case":  {
+        "xsmall":  {
           "description":  "legal and fineprint text",
           "fontSize":  {
             "type":  "dimension",
@@ -3111,7 +3111,7 @@
           },
           "fontWeight":  {
             "type":  "number",
-            "value":  400
+            "value":  600
           },
           "fontStyle":  {
             "type":  "string",
