@@ -56,7 +56,7 @@ const StyledTypography = styled.div<TypographyProps>((props) => {
   };
 
   // Force proper font family based on variant
-  if (variant === 'display' || variant === 'headline') {
+  if (variant === 'display') {
     baseStyles.fontFamily =
       "'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif";
   } else {
@@ -64,7 +64,7 @@ const StyledTypography = styled.div<TypographyProps>((props) => {
       "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif";
   }
 
-  if (variant === 'meta') {
+  if (variant === 'meta' && selectedToken.textCase === 'uppercase') {
     baseStyles.textTransform = 'uppercase';
   }
 

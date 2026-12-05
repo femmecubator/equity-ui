@@ -1,11 +1,6 @@
 export * from './Button';
 export * from './Icon';
-export * from './Avatar';
 export * from './Badge';
-export * from './SectionTitle';
-export * from './MenuItem';
-export * from './Divider';
-export * from './Popover';
 export * from './Checkbox';
 export * from './Radio';
 export * from './Tag';
@@ -14,3 +9,4 @@ export * from './FormField';
 export * from './Dropdown';
 export * from './Multiselect';
 export * from './Typography';
+export * from './Tab';
