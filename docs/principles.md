@@ -42,3 +42,13 @@ Obsidian keeps notes as ordinary Markdown files in a folder on the user's own di
 - File over app makes the copy portable and independent of any one tool.
 
 Decisions that conflict with these principles should be called out explicitly in review.
+
+## Open threads (to explore)
+
+Notes from LX, not yet decided. Each is a question to work through, not a commitment.
+
+- **Governance for community-owned data.** Who decides how shared data is used, changed, shared, or deleted? What rules, roles, and decision processes sit above the individual user?
+- **Data formats and working with data.** Which formats best support portability and long-term readability, and how do we make the data itself easy to inspect and understand?
+- **Community-owned vs. self-managed vs. public data.** These are three different models with different obligations. Community-owned means a group governs it together. Self-managed means each person controls their own. Public means open to anyone. The app's behavior may need to differ between them.
+- **Collective practices.** Co-ops, grassroots organizing, and mutual aid as models for how groups own and steward data together.
+- **Open space.** A place to bring in topics that come up outside the agenda.
