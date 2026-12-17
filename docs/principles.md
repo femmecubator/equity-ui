@@ -1,4 +1,4 @@
-# Product principles
+# data-sovereignty-topics
 
 Working notes from the Folktech session. These guide decisions about how the app stores, syncs, and exposes data.
 
