@@ -54,3 +54,22 @@ Notes from LX, not yet decided. Each is a question to work through, not a commit
 - **Open space.** A place to bring in topics that come up outside the agenda.
 - **Bluesky and portable social data.** Bluesky is built on the AT Protocol, where a user's posts and profile live in a repository that can move between hosts (Personal Data Servers) and can be self-hosted. This is a concrete example of data that is neither purely community-owned nor purely self-managed, and it is a useful reference for how portability can be designed in. To verify: current account migration and self-hosting details.
 - **Disaster resilience for data sovereignty.** If a host, company, or region disappears, can users still reach and restore their data? Questions to work through: local copies as the default, redundant backups the user controls, export formats that restore without this app, and what happens to shared community data when a steward leaves.
+
+## Resources and contacts
+
+Links collected from the LX session and shared notes. Descriptions are from link titles and have not been reviewed.
+
+### Resources
+
+- [Solid](https://solidproject.org): a specification for decentralized personal data stores (pods) where users control where their data lives.
+- [Indigenous data sovereignty (UVic library guide)](https://libguides.uvic.ca/researchdata/about/indigenous-sovereignty): research guide on Indigenous data sovereignty.
+- [Mapeo documentation](https://docs.mapeo.app/): documentation for Mapeo, a mapping tool for territories.
+- [Commons Computer notes](https://notes.commonscomputer.com/6rlSyIJLRCitlHnbwR-6BA?edit): shared notes from the Commons Computer group.
+- [Digital Sovereignty Library](https://digital-sovereignty-library.stats4sd.org/home): a digital sovereignty curriculum in progress. Feedback requested.
+
+### Contacts
+
+- **Digital Sovereignty Library feedback:** carolinadiazmolina1@gmail.com (shared by Krizia Fernando for feedback on the curriculum).
+- [Luandro](https://luandro.com/): personal site.
+- [Terry Bordeleau (Join Tech Circle)](https://jointechcircle.com/m/terry-bordeleau): profile.
+- [Mr Field Tech](https://mrffieldtech.ca/): site.
